@@ -1,0 +1,78 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+h1 {
+  font-size: 2.5em;
+  margin-bottom: 100px;
+}
+
+.box {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  width: 300px;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  width: 80px;
+  border: none;
+  border-radius: 5px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+button {
+  background-color: #ff6f61;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #ff3b2f;
+}
+
+#natija {
+  margin-top: 50px;
+  font-size: 25px;
+  font-weight: bold;
+  min-height: 50px;
+}
+
+.yutdi {
+  color: #00ffb3;
+  animation: yutdi-anim 0.5s ease-in-out;
+}
+
+.yutqazdi {
+  color: #705352;
+  animation: yutqazdi-anim 0.5s ease-in-out;
+}
+
+@keyframes yutdi-anim {
+  from {transform: scale(0.8);}
+  to {transform: scale(1);}
+}
+
+@keyframes yutqazdi-anim {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
